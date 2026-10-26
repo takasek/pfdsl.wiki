@@ -15,3 +15,11 @@ It supports Wiki edit events and manual execution from [Actions](https://github.
 A failed generation keeps the last successfully validated view; check its recorded input revision and the Actions result.
 
 Operational consumer migration and authoritative-roadmap cutover are not enabled by this trial.
+
+## Trial acceptance on 2026-10-26
+
+[Manual generation](https://github.com/takasek/pfdsl/actions/runs/40276950372) published the trial preview using GITHUB_TOKEN.
+[A Wiki page edit](https://github.com/takasek/pfdsl/actions/runs/40277183097) triggered generation automatically.
+[The invalid-input trial](https://github.com/takasek/pfdsl/actions/runs/40277406411) intentionally failed validation and preserved the previous index and SVG.
+The original valid model was restored afterward.
+Git-pushed model changes are followed by manual execution in this trial; automatic delivery for that route has not been accepted.
