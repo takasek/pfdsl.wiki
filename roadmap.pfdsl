@@ -1,7 +1,8 @@
 ---
+title: Roadmap publishing trial
 type: roadmap
 artifact:
   request: { status: done }
-  result: { status: todo, criteria: Trial rendering has been verified. }
+  result: { label: Trial result, status: todo, criteria: Trial rendering has been verified. }
 ---
 request >> verify -> result
