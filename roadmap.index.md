@@ -13,9 +13,7 @@ The SVG records a successful render and is not automatically refreshed after edi
 
 ## Files
 
-- [Companion preview (roadmap.md)](https://github.com/takasek/pfdsl/wiki/roadmap): the rendered companion page.
-- [Companion source](https://raw.githubusercontent.com/wiki/takasek/pfdsl/roadmap.md): the companion's Markdown source.
+- Companion (`roadmap.md`): [preview](https://github.com/takasek/pfdsl/wiki/roadmap) / [source](https://raw.githubusercontent.com/wiki/takasek/pfdsl/roadmap.md).
 - [PFD source (roadmap.pfdsl)](https://raw.githubusercontent.com/wiki/takasek/pfdsl/roadmap.pfdsl): the separate trial model.
-- [Generated SVG (roadmap.svg)](https://raw.githubusercontent.com/wiki/takasek/pfdsl/roadmap.svg): the generated diagram.
 
 Automatic regeneration, operational consumer migration and authoritative-roadmap cutover are not enabled by this trial.
