@@ -13,7 +13,7 @@ This Wiki page is the companion for the separate PFD file.
 
 - [PFD source](https://raw.githubusercontent.com/wiki/takasek/pfdsl/roadmap.pfdsl): the trial model, stored as a separate file.
 - [Generated SVG](https://raw.githubusercontent.com/wiki/takasek/pfdsl/roadmap.svg): a recorded render of that model.
-- `roadmap.md`: this companion page.
+- [Companion source (roadmap.md)](https://raw.githubusercontent.com/wiki/takasek/pfdsl/roadmap.md): the Markdown source of this page.
 
 ## Working with this trial
 
