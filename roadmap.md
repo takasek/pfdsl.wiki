@@ -1,20 +1,10 @@
-# Roadmap: split-file trial
+# Roadmap companion
 
 This is a split-file layout trial for issue #1519, not the operational roadmap.
 The repository roadmap remains authoritative.
 
-This Wiki page is the companion for the separate PFD file.
-
-## Diagram
-
-![Roadmap diagram](roadmap.svg)
-
-## Files
-
-- [PFD source](https://raw.githubusercontent.com/wiki/takasek/pfdsl/roadmap.pfdsl): the trial model, stored as a separate file.
-- [Generated SVG](https://raw.githubusercontent.com/wiki/takasek/pfdsl/roadmap.svg): a recorded render of that model.
-- [Companion preview](https://github.com/takasek/pfdsl/wiki/roadmap): the rendered Wiki page.
-- [Companion source (roadmap.md)](https://raw.githubusercontent.com/wiki/takasek/pfdsl/roadmap.md): the Markdown source.
+This page is the companion for `roadmap.pfdsl`; the two files share the same basename.
+See the [overview and diagram](https://github.com/takasek/pfdsl/wiki/roadmap.index) for the trial's entry page.
 
 ## Working with this trial
 
