@@ -1,7 +1,4 @@
 ---
 type: roadmap
-artifact:
-  request: { status: done }
-  result: { status: todo, criteria: Trial rendering has been verified. }
 ---
-request >> verify -> result
+a >> p -> a
