@@ -1,8 +1,20 @@
 ---
 title: Roadmap publishing trial
 type: roadmap
+baseRef:
+  source: https://github.com/takasek/pfdsl.git
+  revision: 0cc64c943c56754d5df447256c3208bbcc23813e
 artifact:
-  request: { status: done }
-  result: { label: Trial result, status: todo, criteria: Trial rendering has been verified. }
+  request:
+    status: done
+    location: docs/adr/0001-v0.0.2.md
+  result:
+    label: Trial result
+    status: todo
+    criteria: Trial rendering has been verified.
+    location: docs/spec/v0.0.2-unadopted-review-comments.md
+    ref:
+      source: https://github.com/takasek/pfdsl.git
+      revision: 385033c78984837c3b6bf5fc21250d4457313a4b
 ---
 request >> verify -> result
